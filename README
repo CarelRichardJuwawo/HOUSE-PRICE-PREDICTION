@@ -1,0 +1,27 @@
+# House price prediction (Zimbabwe) with multimodal deep learning
+
+Predicts asking prices of houses for sale on property.co.zw from tabular
+features, listing text and photos.
+
+## Contents
+(the tree above, one line per item)
+
+## Setup
+Python 3.12
+pip install -r requirements.txt
+
+## How to run
+1. (Optional) Collect data: python src/01_scrape.py  (needs internet; respect the site's terms)
+2. Open src/02_clean_eda.ipynb: cleaning, EDA, writes data/houses.csv
+3. Open src/03_models.ipynb: features, baselines, multimodal network, evaluation
+   (image/text features are cached as .npy files; first run takes ~10 minutes on CPU)
+
+## Data
+data/houses.csv (N rows), dictionary in data/data_dictionary.md.
+Images: images/<listing_id>_<n>.jpg, up to 3 per listing.
+
+## Results
+(Paste the final results table.)
+
+## Notes
+Random seed 42. Prices are asking prices in USD.
